@@ -28,26 +28,32 @@
     />
     <link rel="icon" href="./ch.svg" type="image/svg+xml" />
     <title>Chenjia He — Game Design Portfolio</title>
-    <script type="module" crossorigin src="./assets/index-DSpZ1rcd.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dl2qHB7Q.css">
+    <script type="module" crossorigin src="./assets/index-CoqZHEW4.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BQtvlGBo.css">
   </head>
   <body>
     <div id="app">
       <header id="head"></header>
-      <main id="home" hidden>
-        <div class="feature">
-          <div id="scene">
-            <div id="stack" aria-hidden="true"></div>
-            <div id="stage">
-              <div id="fallback" aria-hidden="true"></div>
+      <div id="catalog">
+        <main id="home" hidden>
+          <div class="feature">
+            <div id="scene">
+              <div id="stack" aria-hidden="true"></div>
+              <div id="stage">
+                <div id="fallback" aria-hidden="true"></div>
+              </div>
+              <div id="inspect"></div>
             </div>
-            <div id="inspect"></div>
+            <section
+              id="summary"
+              aria-live="polite"
+              aria-atomic="true"
+            ></section>
           </div>
-          <section id="summary" aria-live="polite" aria-atomic="true"></section>
-        </div>
-        <nav id="selector"></nav>
-        <footer id="foot"></footer>
-      </main>
+          <nav id="selector"></nav>
+          <footer id="foot"></footer>
+        </main>
+      </div>
       <main id="page" hidden></main>
     </div>
     <dialog id="viewer"></dialog>
